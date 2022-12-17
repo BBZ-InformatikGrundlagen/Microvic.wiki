@@ -1,2 +1,2 @@
-6* Ziel
+Ziel: 6*
 Diamanten entstehen unter Druck
