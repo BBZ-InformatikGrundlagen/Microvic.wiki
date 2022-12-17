@@ -1,5 +1,7 @@
 Projektplan von Microvic
 
+Favorisiertes Projekt:
+
 Komponenten:
 
 * 1x micro.bit
