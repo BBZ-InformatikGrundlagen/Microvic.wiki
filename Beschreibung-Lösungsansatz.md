@@ -11,6 +11,13 @@ So wollten wir zu Beginn vorgehen:
 8.	Den Gewinner des Spiels anzeigen lassen.
 
 Was für Probleme oder Änderungen haben wir gehabt:
-Buzzer hinzufügen (digital/analog)
-Spieler 2 kann nachziehen für Unentschieden
-Wechsel von Spieler 2 auf Spieler 1, auch wegen der Punkteverteilung. (Bool Funktion)
+
+Die Erstellung der Lichtmuster mit dem Zufallsgenerator ist uns ohne weitere Schwierigkeiten geglückt. Wo wir zu beginn weg Probleme hatten war der Spielerwechsel, da es immer angenommen hat es existiere nur ein Spieler. So haben wir mit der Bool Funktion Zustände definieren können, sodass der MicroBit wusste wann Spieler 1 oder Spieler 2 an der Reihe war. 
+
+Bei der Punkteverteilung konnten wir beide Knöpfe nutzen. Den Timer für einen automatischen Wechsel ohne Eingabe haben wir weggelassen. Der Spielerwechsel findet somit erst beim Betätigen eines Knopfes statt. Dafür läuft ein Countdown von 5 Sekunden nach der Tasteneingabe, sodass der nächste Spieler Zeit hat eine Vermutung für das nächste Muster anstellen zu können. 
+
+Aufgefallen ist uns auch, dass Spieler 2 benachteiligt ist, weil er nicht nachziehen konnte wenn Spieler 1 bereits 5 Punkte hatte. Wir wollten das Spieler 2 seinen Zug noch ausführen kann, um ein Unentschieden zu ermöglichen. So haben wir einen dritten Zustand (/Winner) hinzugefügt, welcher nach jeder Tasteingabe hinterfragt, ob jemand schon 5 Punkte hat. 
+
+Zuletzt wollten wir einen Buzzer implementieren, welcher ertönt sobald ein Sieger oder Unentschieden feststeht. Hierbei versuchten wir über den DigitalValue 0 & 1 den Buzzer ein- beziehungsweise auszuschalten. Was aber nicht funktionierte, so haben wir es über die AnalogValue mit 512/0 versucht. Hier ertönte auch der Buzzer und wir legten fest, dass dieser nach 1 Sekunde aus gehen soll. 
+
+Uns kamen beim probieren immer mehr Ideen auf, welche wir gut genutzt haben um die entstandenen Ninjas zu bekämpfen. 👍 
