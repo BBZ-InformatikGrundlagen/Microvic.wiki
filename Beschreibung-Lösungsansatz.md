@@ -18,6 +18,18 @@ Bei der Punkteverteilung konnten wir beide Knöpfe nutzen. Den Timer für einen 
 
 Aufgefallen ist uns auch, dass Spieler 2 benachteiligt ist, weil er nicht nachziehen konnte wenn Spieler 1 bereits 5 Punkte hatte. Wir wollten das Spieler 2 seinen Zug noch ausführen kann, um ein Unentschieden zu ermöglichen. So haben wir einen dritten Zustand (/Winner) hinzugefügt, welcher nach jeder Tasteingabe hinterfragt, ob jemand schon 5 Punkte hat. 
 
-Zuletzt wollten wir einen Buzzer implementieren, welcher ertönt sobald ein Sieger oder Unentschieden feststeht. Hierbei versuchten wir über den DigitalValue 0 & 1 den Buzzer ein- beziehungsweise auszuschalten. Was aber nicht funktionierte, so haben wir es über die AnalogValue mit 512/0 versucht. Hier ertönte auch der Buzzer und wir legten fest, dass dieser nach 1 Sekunde aus gehen soll. 
+Zuletzt wollten wir einen Buzzer implementieren, welcher ertönt sobald ein Sieger oder Unentschieden feststeht. Hierbei versuchten wir über den DigitalValue 0 & 1 den Buzzer ein- beziehungsweise auszuschalten. Was aber nicht funktionierte, so haben wir es über die AnalogValue mit 512/0 versucht. Hier ertönte auch der Buzzer und wir legten fest, dass dieser nach 1 Sekunde aus gehen soll.
+
+Muss: Abgesehen von dem Hintergrund-Timer, welcher nicht viel Sinn machte, sind alle Muss-Punkte eingehalten worden.
+
+Soll: 
+* Ein Knopf für Punktevergabe und 1  Knopf für Spielzugwechsel ohne Punktevergabe. 
+*  Countdown zum raten. (Neu 5s anstatt 10s)
+* Muster wird zufallsgeneriert angezeigt
+* Punktemaximum wurde festgelegt
+* Beenden des Spiels bei Erreichen der Punktzahl
+* Sieger anzeigen lassen
+* Melodie(Buzzer) Ton bei Siegeranzeige
+
 
 Uns kamen beim probieren immer mehr Ideen auf, welche wir gut genutzt haben um die entstandenen Ninjas zu bekämpfen. 👍 
